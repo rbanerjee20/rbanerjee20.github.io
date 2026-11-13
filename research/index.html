@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <title>Rini Banerjee - Research</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link href="../style.css" rel="stylesheet">
+    <link href="/vendor/bootstrap.min.css" rel="stylesheet">
+    <link href="/style.css" rel="stylesheet">
 </head>
 <body>
 <div class="container">
@@ -18,9 +17,8 @@
                         <h4 style="font-weight: bold">Rini Banerjee</h4>
                     </div>
                     <div class="col-2">
-                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#navbarNav"
-                                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <button class="navbar-toggler" type="button" aria-controls="navbarNav"
+                                aria-expanded="false" aria-label="Toggle navigation">
                             <span class="navbar-toggler-icon"></span>
                         </button>
                     </div>
@@ -29,20 +27,14 @@
                     <div class="align-self-center collapse navbar-collapse" id="navbarNav">
                         <ul class="navbar-nav top-navbar">
                             <li class="nav-item">
-                                <a id="home-tab" class="nav-link" aria-current="page" href="/">home</a>
+                                <a id="home-tab" class="nav-link" href="/">home</a>
                             </li>
-                            <!-- <li class="nav-item">
-                                <a id="cv-tab" class="nav-link" href="/assets/Rini_Banerjee_CV.pdf">cv</a>
-                            </li> -->
                             <li class="nav-item">
-                                <a id="research-tab" class="nav-link" href="/research">research</a>
+                                <a id="research-tab" class="nav-link active" aria-current="page" href="/research">research</a>
                             </li>
                             <li class="nav-item">
                                 <a id="activities-tab" class="nav-link" href="/activities">activities</a>
                             </li>
-                            <!-- <li class="nav-item">
-                                <a id="internships-tab" class="nav-link" href="/internships">internships</a>
-                            </li> -->
                             <li class="nav-item">
                                 <a id="contact-tab" class="nav-link" href="/contact">contact</a>
                             </li>
@@ -55,20 +47,61 @@
     <div class="row align-items-center" style="margin-top: 30px">
         <div class="col-1"></div>
         <div class="col-md-10 col-xs-12">
-            <div id="research"></div>
+            <div id="research">
+                <h4 id="publications">Publications</h4>
+                <ol>
+                <li><p><strong>Code-Specify-Test-Debug-Prove: Flexibly Integrating Separation  Logic Specification into Conventional Workflows</strong>.<br>
+                Zain K Aamer*, <ins>Rini Banerjee</ins>*, Hiroyuki Katsura*, David Kaloper-Meršinjak*, Dimitrios J. Economou, Kayvan Memarian, Dhruv Makwana, Neel Krishnaswami, Benjamin C Pierce, Christopher Pulte, Peter Sewell. PLDI 2026. [<a href="../assets/papers/el2-testing-paper-pldi-26.pdf">pdf</a>]<br>
+                <em>*These authors contributed equally.</em></p></li>
+                <li><p><strong>Fulminate: Testing CN Separation-Logic Specifications in C</strong>.<br>
+                <ins>Rini Banerjee</ins>, Kayvan Memarian, Dhruv Makwana, Christopher Pulte, Neel Krishnaswami, Peter Sewell. POPL 2025. [<a href="../assets/papers/cn-testing-paper-popl-25.pdf">pdf</a>] </p></li>
+                <li><p><strong>Smartphone Security Behavioral Scale: A New Psychometric Measurement for Smartphone Security</strong>.<br>
+                Hsiao-Ying Huang, Soteris Demetriou, <ins>Rini Banerjee</ins>, Güliz Seray Tuncay, Carl A Gunter, Masooda Bashir. Preprint, 2020. [<a href="../assets/papers/ssbs-paper.pdf">pdf</a>]</p></li>
+                </ol>
+                <h4 id="theses">Theses</h4>
+                <ol>
+                <li><strong>Software Transactional Memory for Non-Volatile Memory.</strong><br>
+                Rini Banerjee. MEng thesis, Imperial College London. <em>Awarded the ARM Project Prize.</em> [<a href="../assets/masters_thesis.pdf">pdf</a>]</li>
+                </ol>
+                <h4 id="selectedtalks">Selected talks</h4>
+                <ol>
+                <li><p><strong>Gradual Assurance for Systems Software: A Separation-Logic Approach</strong><br>
+                Invited talk at the <a href="https://iris-project.org/workshop-2026/">Iris Workshop 2026</a><br>
+                ISTA, Vienna, Austria<br>
+                <em>8 June 2026</em><br>
+                [<a href="../assets/talks/iris-workshop-keynote.pdf">slides</a>]</p></li>
+                <li><p><strong>Gradually Retrofitting Assurance into Systems Software: A Separation-Logic Approach</strong><br>
+                Presented at the Theory and Practice of Static Analysis (<a href="https://popl26.sigplan.org/home/tpsa-2026">TPSA</a>) workshop at <a href="https://popl26.sigplan.org/">POPL 2026</a>, with <a href="https://hkatsura.net/">Hiroyuki Katsura</a><br>
+                Rennes, France<br>
+                <em>12 January 2026</em><br>
+                [<a href="../assets/talks/TPSA%20talk_01-2026.pdf">slides</a>]</p></li>
+                <li><p><strong>Separation Logic Testing and Verification for Systems Software</strong><br>
+                Presented as part of the Code Reasoning Spotlight series, with <a href="https://www.cs.ox.ac.uk/people/christopher.pulte/home.html">Christopher Pulte</a><br>
+                Amazon (online)<br>
+                <em>7 May 2025</em><br>
+                [<a href="../assets/talks/amazon-talk.pdf">slides</a>]</p></li>
+                <li><p><strong>Fulminate: Testing CN Separation-Logic Specifications in C</strong><br>
+                Presented at <a href="https://popl25.sigplan.org/">POPL 2025</a><br>
+                Denver, Colorado, USA<br>
+                <em>22 January 2025</em><br>
+                [<a href="../assets/talks/popl-2025-talk.pdf">slides</a>]</p></li>
+                <li><p><strong>Adventures in Specification-Based Testing</strong><br>
+                Presented at the <a href="https://www.newton.ac.uk/event/bspw01/">Big Specification: Specification, Proof, and Testing at Scale</a> workshop, with <a href="https://www.cis.upenn.edu/~bcpierce/">Benjamin C. Pierce</a> and <a href="https://www.cse.chalmers.se/~rjmh/">John Hughes</a><br>
+                Isaac Newton Institute, University of Cambridge<br>
+                <em>8 October 2024</em><br>
+                [<a href="../assets/talks/2024%20-%20VERSE%20testing%20talk%20at%20INI.pdf">slides</a>]  </p></li>
+                </ol>
+            </div>
         </div>
         <div class="col-1"></div>
     </div>
 </div>
-</body>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-        crossorigin="anonymous"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/showdown/1.9.1/showdown.min.js"></script>
-<script src="../main.js"></script>
 <script>
-    setActivePage("research")
-    populateFromData("research", "research.md")
+    // Mobile navbar toggle (replaces the Bootstrap JS bundle).
+    document.querySelector('.navbar-toggler').addEventListener('click', function () {
+        var open = document.getElementById('navbarNav').classList.toggle('show');
+        this.setAttribute('aria-expanded', open);
+    });
 </script>
+</body>
 </html>

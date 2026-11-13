@@ -28,3 +28,8 @@ a, u {
 /* a:hover {
   color: rgb(51, 74, 221);
 } */
+@media (max-width: 768px) {
+    .profile {
+        display: none;
+    }
+}
